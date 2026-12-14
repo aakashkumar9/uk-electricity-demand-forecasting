@@ -1,12 +1,12 @@
 [
   {
     "model":"lstm",
-    "mae":1108.378,
-    "rmse":1359.18,
-    "mape":3.782,
-    "pinball_10":415.703,
-    "pinball_90":273.793,
-    "coverage_80":0.451
+    "mae":1456.67,
+    "rmse":1812.651,
+    "mape":4.86,
+    "pinball_10":495.098,
+    "pinball_90":421.353,
+    "coverage_80":0.458
   },
   {
     "model":"lightgbm",
